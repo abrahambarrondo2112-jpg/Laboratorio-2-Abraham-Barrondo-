@@ -1,0 +1,28 @@
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.exe
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.deps.json
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.runtimeconfig.json
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.dll
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.pdb
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.AssemblyInfo.cs
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.dll
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\refint\tablas de multiplicar.dll
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.pdb
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.genruntimeconfig.cache
+C:\Users\HP\Desktop\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\ref\tablas de multiplicar.dll
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.exe
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.deps.json
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.runtimeconfig.json
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.dll
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\bin\Debug\net10.0\tablas de multiplicar.pdb
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.AssemblyInfo.cs
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.dll
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\refint\tablas de multiplicar.dll
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.pdb
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\tablas de multiplicar.genruntimeconfig.cache
+C:\Users\HP\Desktop\laboratorio 1\tablas de multiplicar\tablas de multiplicar\obj\Debug\net10.0\ref\tablas de multiplicar.dll
